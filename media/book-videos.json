@@ -10,7 +10,7 @@
     "sceneClip": "media/corrections/01.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 0.183,
+    "startSec": 0.0,
     "endSec": 3.33,
     "perspectiveReview": "Corrected poster approved. Reviewed video at 0.05, 0.90, 1.80, 2.60, 3.60 and 4.80 seconds: outer covers face the camera; the spread faces Arthur."
   },
@@ -35,8 +35,8 @@
     "sceneClip": "media/originals/03.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 4.925,
-    "endSec": 19.17
+    "startSec": 4.8,
+    "endSec": 19.105
   },
   {
     "page": 4,
@@ -47,8 +47,8 @@
     "sceneClip": "media/originals/04.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 19.165,
-    "endSec": 37.73
+    "startSec": 19.105,
+    "endSec": 37.67
   },
   {
     "page": 5,
@@ -59,7 +59,7 @@
     "sceneClip": "media/originals/05.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 37.685,
+    "startSec": 37.67,
     "endSec": 42.61
   },
   {
@@ -71,7 +71,7 @@
     "sceneClip": "media/originals/06.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 43.032,
+    "startSec": 42.65,
     "endSec": 44.21
   },
   {
@@ -120,7 +120,7 @@
     "status": "completed",
     "recording": "part1.mp3",
     "startSec": 90.605,
-    "endSec": 115.01
+    "endSec": 114.965
   },
   {
     "page": 11,
@@ -131,7 +131,7 @@
     "sceneClip": "media/originals/11.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 115.005,
+    "startSec": 114.965,
     "endSec": 126.61
   },
   {
@@ -143,7 +143,7 @@
     "sceneClip": "media/originals/12.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 128.971,
+    "startSec": 128.675,
     "endSec": 133.57
   },
   {
@@ -168,7 +168,7 @@
     "status": "completed",
     "recording": "part1.mp3",
     "startSec": 153.005,
-    "endSec": 154.37
+    "endSec": 154.135
   },
   {
     "page": 15,
@@ -179,8 +179,8 @@
     "sceneClip": "media/originals/15.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 154.525,
-    "endSec": 169.49
+    "startSec": 154.25,
+    "endSec": 168.865
   },
   {
     "page": 16,
@@ -191,7 +191,7 @@
     "sceneClip": "media/originals/16.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 169.474,
+    "startSec": 169.3,
     "endSec": 182.15
   },
   {
@@ -203,8 +203,8 @@
     "sceneClip": "media/originals/17.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 183.938,
-    "endSec": 197.49
+    "startSec": 183.74,
+    "endSec": 196.815
   },
   {
     "page": 18,
@@ -215,8 +215,8 @@
     "sceneClip": "media/originals/18.mp4",
     "status": "completed",
     "recording": "part1.mp3",
-    "startSec": 197.485,
-    "endSec": 214.83102
+    "startSec": 197.295,
+    "endSec": 214.8
   },
   {
     "page": 19,
@@ -228,7 +228,7 @@
     "status": "completed",
     "recording": "part2.mp3",
     "startSec": 0.045,
-    "endSec": 11.49
+    "endSec": 11.415
   },
   {
     "page": 20,
@@ -239,8 +239,8 @@
     "sceneClip": "media/originals/20.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 11.445,
-    "endSec": 21.09
+    "startSec": 11.415,
+    "endSec": 21.035
   },
   {
     "page": 21,
@@ -251,8 +251,8 @@
     "sceneClip": "media/originals/21.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 21.085,
-    "endSec": 31.09
+    "startSec": 21.035,
+    "endSec": 30.565
   },
   {
     "page": 22,
@@ -263,8 +263,8 @@
     "sceneClip": "media/originals/22.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 31.149,
-    "endSec": 33.73
+    "startSec": 30.97,
+    "endSec": 33.655
   },
   {
     "page": 23,
@@ -275,8 +275,8 @@
     "sceneClip": "media/originals/23.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 33.725,
-    "endSec": 45.09
+    "startSec": 33.655,
+    "endSec": 45.015
   },
   {
     "page": 24,
@@ -287,8 +287,8 @@
     "sceneClip": "media/originals/24.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 45.085,
-    "endSec": 62.37
+    "startSec": 45.015,
+    "endSec": 62.33
   },
   {
     "page": 25,
@@ -301,8 +301,8 @@
     "sceneClip": "media/corrections/25.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 62.365,
-    "endSec": 71.25,
+    "startSec": 62.33,
+    "endSec": 70.325,
     "perspectiveReview": "Corrected poster approved. Reviewed video at 0.05, 0.90, 1.80, 2.60, 3.60 and 4.80 seconds: outer covers face the camera; the spread faces Arthur."
   },
   {
@@ -314,8 +314,8 @@
     "sceneClip": "media/originals/26.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 71.313,
-    "endSec": 74.37
+    "startSec": 71.13,
+    "endSec": 74.0
   },
   {
     "page": 27,
@@ -326,8 +326,8 @@
     "sceneClip": "media/originals/27.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 74.365,
-    "endSec": 85.01
+    "startSec": 74.25,
+    "endSec": 84.605
   },
   {
     "page": 28,
@@ -362,7 +362,7 @@
     "sceneClip": "media/originals/30.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 107.305,
+    "startSec": 107.05,
     "endSec": 108.77
   },
   {
@@ -375,7 +375,7 @@
     "status": "completed",
     "recording": "part2.mp3",
     "startSec": 108.925,
-    "endSec": 113.81
+    "endSec": 113.46
   },
   {
     "page": 32,
@@ -386,7 +386,7 @@
     "sceneClip": "media/originals/32.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 113.805,
+    "startSec": 113.66,
     "endSec": 122.05
   },
   {
@@ -398,8 +398,8 @@
     "sceneClip": "media/originals/33.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 122.813,
-    "endSec": 134.53
+    "startSec": 122.565,
+    "endSec": 134.19
   },
   {
     "page": 34,
@@ -411,7 +411,7 @@
     "status": "completed",
     "recording": "part2.mp3",
     "startSec": 134.485,
-    "endSec": 142.05
+    "endSec": 141.985
   },
   {
     "page": 35,
@@ -422,8 +422,8 @@
     "sceneClip": "media/originals/35.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 142.045,
-    "endSec": 152.13
+    "startSec": 141.985,
+    "endSec": 151.41
   },
   {
     "page": 36,
@@ -434,7 +434,7 @@
     "sceneClip": "media/originals/36.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 152.085,
+    "startSec": 151.965,
     "endSec": 156.37
   },
   {
@@ -446,7 +446,7 @@
     "sceneClip": "media/originals/37.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 158.658,
+    "startSec": 158.4,
     "endSec": 173.33
   },
   {
@@ -458,7 +458,7 @@
     "sceneClip": "media/originals/38.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 173.805,
+    "startSec": 173.655,
     "endSec": 176.77
   },
   {
@@ -470,8 +470,8 @@
     "sceneClip": "media/originals/39.mp4",
     "status": "completed",
     "recording": "part2.mp3",
-    "startSec": 177.485,
-    "endSec": 188.36898
+    "startSec": 177.36,
+    "endSec": 188.32
   },
   {
     "page": 40,
@@ -483,7 +483,7 @@
     "status": "completed",
     "recording": "part3.mp3",
     "startSec": 0.525,
-    "endSec": 3.73
+    "endSec": 3.675
   },
   {
     "page": 41,
@@ -494,8 +494,8 @@
     "sceneClip": "media/originals/41.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 3.685,
-    "endSec": 8.37
+    "startSec": 3.675,
+    "endSec": 8.29
   },
   {
     "page": 42,
@@ -506,8 +506,8 @@
     "sceneClip": "media/originals/42.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 8.325,
-    "endSec": 27.73
+    "startSec": 8.29,
+    "endSec": 27.66
   },
   {
     "page": 43,
@@ -518,8 +518,8 @@
     "sceneClip": "media/originals/43.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 27.685,
-    "endSec": 30.85
+    "startSec": 27.66,
+    "endSec": 30.79
   },
   {
     "page": 44,
@@ -530,7 +530,7 @@
     "sceneClip": "media/originals/44.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 30.805,
+    "startSec": 30.79,
     "endSec": 39.49
   },
   {
@@ -542,8 +542,8 @@
     "sceneClip": "media/originals/45.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 39.837,
-    "endSec": 42.05
+    "startSec": 39.645,
+    "endSec": 41.99
   },
   {
     "page": 46,
@@ -554,7 +554,7 @@
     "sceneClip": "media/originals/46.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 42.005,
+    "startSec": 41.99,
     "endSec": 49.21
   },
   {
@@ -578,8 +578,8 @@
     "sceneClip": "media/originals/48.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 57.165,
-    "endSec": 68.023
+    "startSec": 57.02,
+    "endSec": 67.66
   },
   {
     "page": 49,
@@ -590,7 +590,7 @@
     "sceneClip": "media/originals/49.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 67.992,
+    "startSec": 67.88,
     "endSec": 77.677
   },
   {
@@ -603,7 +603,7 @@
     "status": "completed",
     "recording": "part3.mp3",
     "startSec": 78.725,
-    "endSec": 84.97
+    "endSec": 84.7
   },
   {
     "page": 51,
@@ -615,7 +615,7 @@
     "status": "completed",
     "recording": "part3.mp3",
     "startSec": 84.925,
-    "endSec": 95.501
+    "endSec": 95.07
   },
   {
     "page": 52,
@@ -627,7 +627,7 @@
     "status": "completed",
     "recording": "part3.mp3",
     "startSec": 95.474,
-    "endSec": 106.343
+    "endSec": 105.99
   },
   {
     "page": 53,
@@ -638,8 +638,8 @@
     "sceneClip": "media/originals/53.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 106.312,
-    "endSec": 115.93
+    "startSec": 106.185,
+    "endSec": 115.625
   },
   {
     "page": 54,
@@ -651,7 +651,7 @@
     "status": "completed",
     "recording": "part3.mp3",
     "startSec": 115.885,
-    "endSec": 119.97
+    "endSec": 119.19
   },
   {
     "page": 55,
@@ -663,7 +663,7 @@
     "status": "completed",
     "recording": "part3.mp3",
     "startSec": 119.965,
-    "endSec": 125.21
+    "endSec": 124.875
   },
   {
     "page": 56,
@@ -675,7 +675,7 @@
     "status": "completed",
     "recording": "part3.mp3",
     "startSec": 125.165,
-    "endSec": 136.137
+    "endSec": 135.815
   },
   {
     "page": 57,
@@ -687,7 +687,7 @@
     "status": "completed",
     "recording": "part3.mp3",
     "startSec": 136.125,
-    "endSec": 141.13
+    "endSec": 140.815
   },
   {
     "page": 58,
@@ -710,7 +710,7 @@
     "sceneClip": "media/originals/59.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 156.365,
+    "startSec": 156.215,
     "endSec": 167.57
   },
   {
@@ -722,7 +722,7 @@
     "sceneClip": "media/originals/60.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 169.565,
+    "startSec": 169.435,
     "endSec": 179.17
   },
   {
@@ -734,7 +734,7 @@
     "sceneClip": "media/originals/61.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 179.405,
+    "startSec": 179.25,
     "endSec": 189.33
   },
   {
@@ -746,7 +746,7 @@
     "sceneClip": "media/originals/62.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 189.965,
+    "startSec": 189.755,
     "endSec": 200.41
   },
   {
@@ -758,7 +758,7 @@
     "sceneClip": "media/originals/63.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 200.965,
+    "startSec": 200.6,
     "endSec": 202.13
   },
   {
@@ -770,7 +770,7 @@
     "sceneClip": "media/originals/64.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 202.605,
+    "startSec": 202.48,
     "endSec": 207.97
   },
   {
@@ -782,7 +782,7 @@
     "sceneClip": "media/originals/65.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 208.445,
+    "startSec": 208.31,
     "endSec": 218.29
   },
   {
@@ -794,7 +794,7 @@
     "sceneClip": "media/originals/66.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 219.632,
+    "startSec": 219.325,
     "endSec": 222.05
   },
   {
@@ -806,7 +806,7 @@
     "sceneClip": "media/originals/67.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 222.285,
+    "startSec": 222.11,
     "endSec": 226.21
   },
   {
@@ -818,8 +818,8 @@
     "sceneClip": "media/originals/68.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 227.135,
-    "endSec": 229.31
+    "startSec": 226.77,
+    "endSec": 228.775
   },
   {
     "page": 69,
@@ -830,7 +830,7 @@
     "sceneClip": "media/originals/69.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 229.335,
+    "startSec": 229.165,
     "endSec": 232.19
   },
   {
@@ -842,7 +842,7 @@
     "sceneClip": "media/originals/70.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 234.042,
+    "startSec": 233.86,
     "endSec": 250.51
   },
   {
@@ -854,7 +854,7 @@
     "sceneClip": "media/originals/71.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 251.402,
+    "startSec": 251.19,
     "endSec": 263.71
   },
   {
@@ -866,7 +866,7 @@
     "sceneClip": "media/originals/72.mp4",
     "status": "completed",
     "recording": "part3.mp3",
-    "startSec": 264.207,
+    "startSec": 263.99,
     "endSec": 277.28
   }
 ]
